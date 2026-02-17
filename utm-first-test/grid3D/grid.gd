@@ -40,24 +40,39 @@ func _remove_grid():
 		node.queue_free()
 
 func _create_grid():
+	var space := get_world_3d().direct_space_state
+
 	for y in range(depth):
 		for z in range(height):
 			for x in range(width):
 
-				var mesh := MeshInstance3D.new()
-				var sphere := SphereMesh.new()
-
-				sphere.radius = cellSize * 0.5
-				sphere.height = cellSize
-
-				mesh.mesh = sphere
-				add_child(mesh)
-
-				mesh.global_position = global_position + Vector3(
+				var cell_world_pos := global_position + Vector3(
 					x * (cellSize + margin),
 					y * (cellSize + margin),
 					z * (cellSize + margin)
 				)
 
-				if Engine.is_editor_hint():
-					mesh.owner = get_tree().edited_scene_root
+				var from := Vector3(cell_world_pos.x, 1000, cell_world_pos.z)
+				var to   := Vector3(cell_world_pos.x, -1000, cell_world_pos.z)
+
+				var query := PhysicsRayQueryParameters3D.create(from, to)
+				query.collide_with_areas = false
+				query.collide_with_bodies = true
+
+				var hit := space.intersect_ray(query)
+				# Only spawn if NOT underground
+				if not hit or cell_world_pos.y >= hit.position.y:
+
+					var mesh := MeshInstance3D.new()
+					var sphere := SphereMesh.new()
+
+					sphere.radius = cellSize * 0.5
+					sphere.height = cellSize
+
+					mesh.mesh = sphere
+					add_child(mesh)
+
+					mesh.global_position = cell_world_pos
+
+					if Engine.is_editor_hint():
+						mesh.owner = get_tree().edited_scene_root
