@@ -34,11 +34,29 @@ extends Node3D
 func _ready() -> void:
 	_remove_grid()
 	_create_grid()
-
+func _process(_delta):
+	if not Engine.is_editor_hint():
+		_draw_debug()
 func _remove_grid():
 	for node in get_children():
 		node.queue_free()
+func _draw_debug():
+	var space := get_world_3d().direct_space_state
 
+	for y in range(depth):
+		for z in range(height):
+			for x in range(width):
+
+				var cell_world_pos := global_position + Vector3(
+					x * (cellSize + margin),
+					y * (cellSize + margin),
+					z * (cellSize + margin)
+				)
+
+				var from := Vector3(cell_world_pos.x, 1000, cell_world_pos.z)
+				var to   := Vector3(cell_world_pos.x, -1000, cell_world_pos.z)
+
+				DebugDraw3D.draw_line(from, to, Color.RED)
 func _create_grid():
 	var space := get_world_3d().direct_space_state
 
@@ -51,10 +69,10 @@ func _create_grid():
 					y * (cellSize + margin),
 					z * (cellSize + margin)
 				)
-				print("test")
 
 				var from := Vector3(cell_world_pos.x, 1000, cell_world_pos.z)
 				var to   := Vector3(cell_world_pos.x, -1000, cell_world_pos.z)
+				
 
 				var query := PhysicsRayQueryParameters3D.create(from, to)
 				query.collide_with_areas = false

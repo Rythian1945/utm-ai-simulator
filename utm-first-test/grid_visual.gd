@@ -23,4 +23,3 @@ func _draw():
 					t * tier_height,
 					y * cell_size
 				)
-				draw_sphere(p, 1.5)
