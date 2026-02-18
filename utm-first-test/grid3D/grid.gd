@@ -51,6 +51,7 @@ func _create_grid():
 					y * (cellSize + margin),
 					z * (cellSize + margin)
 				)
+				print("test")
 
 				var from := Vector3(cell_world_pos.x, 1000, cell_world_pos.z)
 				var to   := Vector3(cell_world_pos.x, -1000, cell_world_pos.z)
