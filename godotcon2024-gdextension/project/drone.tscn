@@ -1,0 +1,2197 @@
+[gd_scene load_steps=277 format=3 uid="uid://baqchnx0276qn"]
+
+[ext_resource type="ArrayMesh" uid="uid://dkiy8kypvvju0" path="res://Untitled.obj" id="2_d5du7"]
+[ext_resource type="Texture2D" uid="uid://bxya75y2fyat4" path="res://img/area1.png" id="2_puw62"]
+[ext_resource type="Script" uid="uid://dloqpksm8rbnl" path="res://grid_logic.gd" id="3_puw62"]
+[ext_resource type="Script" uid="uid://c14ioy0b1s0jw" path="res://grid_visual.gd" id="4_30i2v"]
+[ext_resource type="PackedScene" uid="uid://dtq1miflhxpmd" path="res://grid3D/grid.tscn" id="5_ardpj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d5du7"]
+albedo_texture = ExtResource("2_puw62")
+
+[sub_resource type="SphereMesh" id="SphereMesh_ardpj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_2bwtr"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6d57s"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_4qt7m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_812hj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5cw47"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_a0wcy"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ouhe8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_sf7b0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_1jl7m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5hrs5"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_i0ph7"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ll3o1"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mjs2w"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_uvyfx"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_41a3j"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3srro"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6p2ph"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ehc1f"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y0lko"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_tadlw"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_tgilb"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_l234d"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_r6mxk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o18qc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_vmtcu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_a6411"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_xvw3k"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jqlyo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jq3ms"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_vd4j1"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mxa4j"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_kb2qv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_a4xuo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_gpjr3"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_yc703"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7dvv6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ogtjv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jywwl"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3fm3y"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_bd3cj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_35bk6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5ct1h"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_bh00p"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_fppbr"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_rk0dd"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_awmyu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mfawu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_iw0hj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_pfngf"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_1b0n2"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_i8yc3"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_np2r6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_oagbi"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_h22da"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0syix"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_780uk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_oo3wn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_c6a32"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ykini"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ncnw8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y7h05"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ff3pe"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0objo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_p6y08"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y0pve"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_lfll0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3aieg"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ugn6u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5v85p"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_56xh4"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_d1c4k"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_okixj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mrkih"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_cbe8m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qik3x"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qqxkm"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_t686j"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8r4yl"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7hifb"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_danys"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_68jae"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7yxbv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_m2244"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_cuhd8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_kpfvn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_4i7yj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qjefd"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_oq7ma"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o50lc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y76go"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_yc8tl"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8aqrr"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6wrsk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_bqocu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5f34v"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_vhwew"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7g32v"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_733d8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8o8mt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_4h6kf"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_osexi"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dnhst"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ehyo5"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_upwhp"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_suj0x"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_88ovu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dn040"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_2t2l8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_meulm"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wq77d"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5ndl7"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_vn3nv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_68u4o"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_xveas"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_fakwa"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_olkbl"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7oppm"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_v2dcj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_w3l08"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_puh64"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_40s2m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_eqpsh"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_2lsxj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_pntes"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8kb6d"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o0kmt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jweqt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_68y4u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0a77g"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_chtg7"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_btogk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y633u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mpaj5"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_l6l1b"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_hx6gu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ccv2w"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mmexh"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ogp78"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_cxbti"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_gx66k"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_v506m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ltsqj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ed3ox"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8sof0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_su3lt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_v6v2f"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_es8bj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dsqnw"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_pnkjb"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_r6g4h"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7mmly"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ymsrt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_d4juv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7xo80"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_4bukn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_muve6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0kt74"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_v327u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wnrat"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_i2635"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8i66w"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7ts3p"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_62iik"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dslgb"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_i8hbn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dmiwf"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_campn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_lwg4x"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_l8uhd"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ccwdw"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_atke6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qxruf"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wm5oe"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_340ug"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_gt5v6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ajmqt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ibxv0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_powsi"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_1jdpk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ju4x2"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_gribf"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jq7yn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o0r3o"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6djoa"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_xl3qc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6khun"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_hcgm4"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wqb4u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_to83c"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_obr6i"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3elvo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3tcad"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8wbj1"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_nrqm6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_kuob7"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_shc2u"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6scco"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_84vbt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_plo5r"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_yyrn5"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_lt3r0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_msyuw"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_51b7m"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_svssj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_rtvt2"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wbm6a"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_f1l3q"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8w2h3"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_icyqc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_si3tr"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_2f5oo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_t7fq0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_s1rvs"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5gv7g"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ew6lg"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jmrmn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_j24ke"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7bbcc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_kue22"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_d1h8o"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_n0hv6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_rae51"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_tsuh4"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_er1gk"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_itkp5"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_fhtak"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7ki37"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_y37u2"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0x5jn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_uogpu"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6whgt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_31mce"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8h4og"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_26uuq"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_we8w8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_bdmjr"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_rxeu8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_smnbd"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_dh4xp"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ritrn"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_h723w"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_w7iae"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_v1uk6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_76reo"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_poorb"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_cylvt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_47itc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jteqv"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_2v8ny"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wx1ej"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_g5wi6"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_mtpcc"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_polb4"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_3dbe0"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_d5ugt"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qmwfs"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_fmy07"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_xhea4"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_5obq3"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0ev3v"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_jaoxi"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_xmatj"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_ds63e"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_adesw"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8528k"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_yc2y8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_7b40o"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_1ekr8"]
+radius = 0.25
+height = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_o3yyr"]
+radius = 0.25
+height = 0.5
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -329.00293, 49788.26, -5733.7266)
+far = 100000.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 391.9638, 0)
+shadow_enabled = true
+
+[node name="İstanbulMapMesh" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_d5du7")
+mesh = ExtResource("2_d5du7")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="İstanbulMapMesh"]
+
+[node name="GridLogic" type="Node3D" parent="."]
+script = ExtResource("3_puw62")
+
+[node name="GridVisual" type="Node3D" parent="."]
+script = ExtResource("4_30i2v")
+
+[node name="grid" parent="." instance=ExtResource("5_ardpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 318.118, 3.872385, -1419.157)
+width = 10
+height = 9
+depth = 3
+
+[node name="@MeshInstance3D@28535" type="MeshInstance3D" parent="grid"]
+mesh = SubResource("SphereMesh_ardpj")
+
+[node name="@MeshInstance3D@28536" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 0)
+mesh = SubResource("SphereMesh_2bwtr")
+
+[node name="@MeshInstance3D@28537" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 0)
+mesh = SubResource("SphereMesh_6d57s")
+
+[node name="@MeshInstance3D@28538" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 0)
+mesh = SubResource("SphereMesh_4qt7m")
+
+[node name="@MeshInstance3D@28539" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 0)
+mesh = SubResource("SphereMesh_812hj")
+
+[node name="@MeshInstance3D@28540" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 0)
+mesh = SubResource("SphereMesh_5cw47")
+
+[node name="@MeshInstance3D@28541" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 0)
+mesh = SubResource("SphereMesh_a0wcy")
+
+[node name="@MeshInstance3D@28542" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 0)
+mesh = SubResource("SphereMesh_ouhe8")
+
+[node name="@MeshInstance3D@28543" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 0)
+mesh = SubResource("SphereMesh_sf7b0")
+
+[node name="@MeshInstance3D@28544" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 0)
+mesh = SubResource("SphereMesh_1jl7m")
+
+[node name="@MeshInstance3D@28545" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 50.5)
+mesh = SubResource("SphereMesh_5hrs5")
+
+[node name="@MeshInstance3D@28546" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 50.5)
+mesh = SubResource("SphereMesh_i0ph7")
+
+[node name="@MeshInstance3D@28547" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 50.5)
+mesh = SubResource("SphereMesh_ll3o1")
+
+[node name="@MeshInstance3D@28548" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 50.5)
+mesh = SubResource("SphereMesh_mjs2w")
+
+[node name="@MeshInstance3D@28549" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 50.5)
+mesh = SubResource("SphereMesh_uvyfx")
+
+[node name="@MeshInstance3D@28550" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 50.5)
+mesh = SubResource("SphereMesh_41a3j")
+
+[node name="@MeshInstance3D@28551" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 50.5)
+mesh = SubResource("SphereMesh_3srro")
+
+[node name="@MeshInstance3D@28552" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 50.5)
+mesh = SubResource("SphereMesh_6p2ph")
+
+[node name="@MeshInstance3D@28553" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 50.5)
+mesh = SubResource("SphereMesh_ehc1f")
+
+[node name="@MeshInstance3D@28554" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 50.5)
+mesh = SubResource("SphereMesh_y0lko")
+
+[node name="@MeshInstance3D@28555" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 101)
+mesh = SubResource("SphereMesh_tadlw")
+
+[node name="@MeshInstance3D@28556" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 101)
+mesh = SubResource("SphereMesh_tgilb")
+
+[node name="@MeshInstance3D@28557" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 101)
+mesh = SubResource("SphereMesh_l234d")
+
+[node name="@MeshInstance3D@28558" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 101)
+mesh = SubResource("SphereMesh_r6mxk")
+
+[node name="@MeshInstance3D@28559" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 101)
+mesh = SubResource("SphereMesh_o18qc")
+
+[node name="@MeshInstance3D@28560" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 101)
+mesh = SubResource("SphereMesh_vmtcu")
+
+[node name="@MeshInstance3D@28561" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 101)
+mesh = SubResource("SphereMesh_a6411")
+
+[node name="@MeshInstance3D@28562" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 101)
+mesh = SubResource("SphereMesh_xvw3k")
+
+[node name="@MeshInstance3D@28563" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 101)
+mesh = SubResource("SphereMesh_jqlyo")
+
+[node name="@MeshInstance3D@28564" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 101)
+mesh = SubResource("SphereMesh_jq3ms")
+
+[node name="@MeshInstance3D@28565" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 151.5)
+mesh = SubResource("SphereMesh_vd4j1")
+
+[node name="@MeshInstance3D@28566" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 151.5)
+mesh = SubResource("SphereMesh_mxa4j")
+
+[node name="@MeshInstance3D@28567" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 151.5)
+mesh = SubResource("SphereMesh_kb2qv")
+
+[node name="@MeshInstance3D@28568" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 151.5)
+mesh = SubResource("SphereMesh_a4xuo")
+
+[node name="@MeshInstance3D@28569" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 151.5)
+mesh = SubResource("SphereMesh_gpjr3")
+
+[node name="@MeshInstance3D@28570" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 151.5)
+mesh = SubResource("SphereMesh_yc703")
+
+[node name="@MeshInstance3D@28571" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 151.5)
+mesh = SubResource("SphereMesh_7dvv6")
+
+[node name="@MeshInstance3D@28572" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 151.5)
+mesh = SubResource("SphereMesh_ogtjv")
+
+[node name="@MeshInstance3D@28573" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 151.5)
+mesh = SubResource("SphereMesh_jywwl")
+
+[node name="@MeshInstance3D@28574" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 151.5)
+mesh = SubResource("SphereMesh_3fm3y")
+
+[node name="@MeshInstance3D@28575" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 202)
+mesh = SubResource("SphereMesh_bd3cj")
+
+[node name="@MeshInstance3D@28576" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 202)
+mesh = SubResource("SphereMesh_35bk6")
+
+[node name="@MeshInstance3D@28577" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 202)
+mesh = SubResource("SphereMesh_5ct1h")
+
+[node name="@MeshInstance3D@28578" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 202)
+mesh = SubResource("SphereMesh_bh00p")
+
+[node name="@MeshInstance3D@28579" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 202)
+mesh = SubResource("SphereMesh_fppbr")
+
+[node name="@MeshInstance3D@28580" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 202)
+mesh = SubResource("SphereMesh_rk0dd")
+
+[node name="@MeshInstance3D@28581" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 202)
+mesh = SubResource("SphereMesh_awmyu")
+
+[node name="@MeshInstance3D@28582" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 202)
+mesh = SubResource("SphereMesh_mfawu")
+
+[node name="@MeshInstance3D@28583" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 202)
+mesh = SubResource("SphereMesh_iw0hj")
+
+[node name="@MeshInstance3D@28584" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 202)
+mesh = SubResource("SphereMesh_pfngf")
+
+[node name="@MeshInstance3D@28585" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 252.5)
+mesh = SubResource("SphereMesh_1b0n2")
+
+[node name="@MeshInstance3D@28586" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 252.5)
+mesh = SubResource("SphereMesh_i8yc3")
+
+[node name="@MeshInstance3D@28587" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 252.5)
+mesh = SubResource("SphereMesh_np2r6")
+
+[node name="@MeshInstance3D@28588" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 252.5)
+mesh = SubResource("SphereMesh_oagbi")
+
+[node name="@MeshInstance3D@28589" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 252.5)
+mesh = SubResource("SphereMesh_h22da")
+
+[node name="@MeshInstance3D@28590" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 252.5)
+mesh = SubResource("SphereMesh_0syix")
+
+[node name="@MeshInstance3D@28591" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 252.5)
+mesh = SubResource("SphereMesh_780uk")
+
+[node name="@MeshInstance3D@28592" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 252.5)
+mesh = SubResource("SphereMesh_oo3wn")
+
+[node name="@MeshInstance3D@28593" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 252.5)
+mesh = SubResource("SphereMesh_c6a32")
+
+[node name="@MeshInstance3D@28594" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 252.5)
+mesh = SubResource("SphereMesh_ykini")
+
+[node name="@MeshInstance3D@28595" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 303)
+mesh = SubResource("SphereMesh_ncnw8")
+
+[node name="@MeshInstance3D@28596" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 303)
+mesh = SubResource("SphereMesh_y7h05")
+
+[node name="@MeshInstance3D@28597" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 303)
+mesh = SubResource("SphereMesh_ff3pe")
+
+[node name="@MeshInstance3D@28598" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 303)
+mesh = SubResource("SphereMesh_0objo")
+
+[node name="@MeshInstance3D@28599" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 303)
+mesh = SubResource("SphereMesh_p6y08")
+
+[node name="@MeshInstance3D@28600" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 303)
+mesh = SubResource("SphereMesh_y0pve")
+
+[node name="@MeshInstance3D@28601" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 303)
+mesh = SubResource("SphereMesh_lfll0")
+
+[node name="@MeshInstance3D@28602" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 303)
+mesh = SubResource("SphereMesh_3aieg")
+
+[node name="@MeshInstance3D@28603" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 303)
+mesh = SubResource("SphereMesh_ugn6u")
+
+[node name="@MeshInstance3D@28604" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 303)
+mesh = SubResource("SphereMesh_5v85p")
+
+[node name="@MeshInstance3D@28605" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 353.5)
+mesh = SubResource("SphereMesh_56xh4")
+
+[node name="@MeshInstance3D@28606" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 353.5)
+mesh = SubResource("SphereMesh_d1c4k")
+
+[node name="@MeshInstance3D@28607" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 353.5)
+mesh = SubResource("SphereMesh_okixj")
+
+[node name="@MeshInstance3D@28608" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 353.5)
+mesh = SubResource("SphereMesh_mrkih")
+
+[node name="@MeshInstance3D@28609" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 353.5)
+mesh = SubResource("SphereMesh_cbe8m")
+
+[node name="@MeshInstance3D@28610" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 353.5)
+mesh = SubResource("SphereMesh_qik3x")
+
+[node name="@MeshInstance3D@28611" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 353.5)
+mesh = SubResource("SphereMesh_qqxkm")
+
+[node name="@MeshInstance3D@28612" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 353.5)
+mesh = SubResource("SphereMesh_t686j")
+
+[node name="@MeshInstance3D@28613" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 353.5)
+mesh = SubResource("SphereMesh_8r4yl")
+
+[node name="@MeshInstance3D@28614" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 353.5)
+mesh = SubResource("SphereMesh_7hifb")
+
+[node name="@MeshInstance3D@28615" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 404)
+mesh = SubResource("SphereMesh_danys")
+
+[node name="@MeshInstance3D@28616" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 0, 404)
+mesh = SubResource("SphereMesh_68jae")
+
+[node name="@MeshInstance3D@28617" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 0, 404)
+mesh = SubResource("SphereMesh_7yxbv")
+
+[node name="@MeshInstance3D@28618" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 0, 404)
+mesh = SubResource("SphereMesh_m2244")
+
+[node name="@MeshInstance3D@28619" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 0, 404)
+mesh = SubResource("SphereMesh_cuhd8")
+
+[node name="@MeshInstance3D@28620" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 0, 404)
+mesh = SubResource("SphereMesh_kpfvn")
+
+[node name="@MeshInstance3D@28621" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 0, 404)
+mesh = SubResource("SphereMesh_4i7yj")
+
+[node name="@MeshInstance3D@28622" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 0, 404)
+mesh = SubResource("SphereMesh_qjefd")
+
+[node name="@MeshInstance3D@28623" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 0, 404)
+mesh = SubResource("SphereMesh_oq7ma")
+
+[node name="@MeshInstance3D@28624" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 0, 404)
+mesh = SubResource("SphereMesh_o50lc")
+
+[node name="@MeshInstance3D@28625" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 0)
+mesh = SubResource("SphereMesh_y76go")
+
+[node name="@MeshInstance3D@28626" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 0)
+mesh = SubResource("SphereMesh_yc8tl")
+
+[node name="@MeshInstance3D@28627" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 0)
+mesh = SubResource("SphereMesh_8aqrr")
+
+[node name="@MeshInstance3D@28628" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 0)
+mesh = SubResource("SphereMesh_6wrsk")
+
+[node name="@MeshInstance3D@28629" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 0)
+mesh = SubResource("SphereMesh_bqocu")
+
+[node name="@MeshInstance3D@28630" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 0)
+mesh = SubResource("SphereMesh_5f34v")
+
+[node name="@MeshInstance3D@28631" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 0)
+mesh = SubResource("SphereMesh_vhwew")
+
+[node name="@MeshInstance3D@28632" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 0)
+mesh = SubResource("SphereMesh_7g32v")
+
+[node name="@MeshInstance3D@28633" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 0)
+mesh = SubResource("SphereMesh_733d8")
+
+[node name="@MeshInstance3D@28634" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 0)
+mesh = SubResource("SphereMesh_8o8mt")
+
+[node name="@MeshInstance3D@28635" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 50.5)
+mesh = SubResource("SphereMesh_4h6kf")
+
+[node name="@MeshInstance3D@28636" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 50.5)
+mesh = SubResource("SphereMesh_osexi")
+
+[node name="@MeshInstance3D@28637" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 50.5)
+mesh = SubResource("SphereMesh_dnhst")
+
+[node name="@MeshInstance3D@28638" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 50.5)
+mesh = SubResource("SphereMesh_ehyo5")
+
+[node name="@MeshInstance3D@28639" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_upwhp")
+
+[node name="@MeshInstance3D@28640" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_suj0x")
+
+[node name="@MeshInstance3D@28641" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_88ovu")
+
+[node name="@MeshInstance3D@28642" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_dn040")
+
+[node name="@MeshInstance3D@28643" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_2t2l8")
+
+[node name="@MeshInstance3D@28644" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 50.5)
+mesh = SubResource("SphereMesh_meulm")
+
+[node name="@MeshInstance3D@28645" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 101)
+mesh = SubResource("SphereMesh_wq77d")
+
+[node name="@MeshInstance3D@28646" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 101)
+mesh = SubResource("SphereMesh_5ndl7")
+
+[node name="@MeshInstance3D@28647" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 101)
+mesh = SubResource("SphereMesh_vn3nv")
+
+[node name="@MeshInstance3D@28648" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 101)
+mesh = SubResource("SphereMesh_68u4o")
+
+[node name="@MeshInstance3D@28649" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 101)
+mesh = SubResource("SphereMesh_xveas")
+
+[node name="@MeshInstance3D@28650" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 101)
+mesh = SubResource("SphereMesh_fakwa")
+
+[node name="@MeshInstance3D@28651" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 101)
+mesh = SubResource("SphereMesh_olkbl")
+
+[node name="@MeshInstance3D@28652" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 101)
+mesh = SubResource("SphereMesh_7oppm")
+
+[node name="@MeshInstance3D@28653" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 101)
+mesh = SubResource("SphereMesh_v2dcj")
+
+[node name="@MeshInstance3D@28654" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 101)
+mesh = SubResource("SphereMesh_w3l08")
+
+[node name="@MeshInstance3D@28655" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 151.5)
+mesh = SubResource("SphereMesh_puh64")
+
+[node name="@MeshInstance3D@28656" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 151.5)
+mesh = SubResource("SphereMesh_40s2m")
+
+[node name="@MeshInstance3D@28657" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 151.5)
+mesh = SubResource("SphereMesh_eqpsh")
+
+[node name="@MeshInstance3D@28658" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 151.5)
+mesh = SubResource("SphereMesh_2lsxj")
+
+[node name="@MeshInstance3D@28659" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_pntes")
+
+[node name="@MeshInstance3D@28660" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_8kb6d")
+
+[node name="@MeshInstance3D@28661" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_o0kmt")
+
+[node name="@MeshInstance3D@28662" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_jweqt")
+
+[node name="@MeshInstance3D@28663" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_68y4u")
+
+[node name="@MeshInstance3D@28664" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 151.5)
+mesh = SubResource("SphereMesh_0a77g")
+
+[node name="@MeshInstance3D@28665" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 202)
+mesh = SubResource("SphereMesh_chtg7")
+
+[node name="@MeshInstance3D@28666" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 202)
+mesh = SubResource("SphereMesh_btogk")
+
+[node name="@MeshInstance3D@28667" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 202)
+mesh = SubResource("SphereMesh_y633u")
+
+[node name="@MeshInstance3D@28668" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 202)
+mesh = SubResource("SphereMesh_mpaj5")
+
+[node name="@MeshInstance3D@28669" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 202)
+mesh = SubResource("SphereMesh_l6l1b")
+
+[node name="@MeshInstance3D@28670" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 202)
+mesh = SubResource("SphereMesh_hx6gu")
+
+[node name="@MeshInstance3D@28671" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 202)
+mesh = SubResource("SphereMesh_ccv2w")
+
+[node name="@MeshInstance3D@28672" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 202)
+mesh = SubResource("SphereMesh_mmexh")
+
+[node name="@MeshInstance3D@28673" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 202)
+mesh = SubResource("SphereMesh_ogp78")
+
+[node name="@MeshInstance3D@28674" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 202)
+mesh = SubResource("SphereMesh_cxbti")
+
+[node name="@MeshInstance3D@28675" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 252.5)
+mesh = SubResource("SphereMesh_gx66k")
+
+[node name="@MeshInstance3D@28676" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 252.5)
+mesh = SubResource("SphereMesh_v506m")
+
+[node name="@MeshInstance3D@28677" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 252.5)
+mesh = SubResource("SphereMesh_ltsqj")
+
+[node name="@MeshInstance3D@28678" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 252.5)
+mesh = SubResource("SphereMesh_ed3ox")
+
+[node name="@MeshInstance3D@28679" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_8sof0")
+
+[node name="@MeshInstance3D@28680" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_su3lt")
+
+[node name="@MeshInstance3D@28681" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_v6v2f")
+
+[node name="@MeshInstance3D@28682" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_es8bj")
+
+[node name="@MeshInstance3D@28683" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_dsqnw")
+
+[node name="@MeshInstance3D@28684" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 252.5)
+mesh = SubResource("SphereMesh_pnkjb")
+
+[node name="@MeshInstance3D@28685" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 303)
+mesh = SubResource("SphereMesh_r6g4h")
+
+[node name="@MeshInstance3D@28686" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 303)
+mesh = SubResource("SphereMesh_7mmly")
+
+[node name="@MeshInstance3D@28687" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 303)
+mesh = SubResource("SphereMesh_ymsrt")
+
+[node name="@MeshInstance3D@28688" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 303)
+mesh = SubResource("SphereMesh_d4juv")
+
+[node name="@MeshInstance3D@28689" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 303)
+mesh = SubResource("SphereMesh_7xo80")
+
+[node name="@MeshInstance3D@28690" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 303)
+mesh = SubResource("SphereMesh_4bukn")
+
+[node name="@MeshInstance3D@28691" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 303)
+mesh = SubResource("SphereMesh_muve6")
+
+[node name="@MeshInstance3D@28692" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 303)
+mesh = SubResource("SphereMesh_0kt74")
+
+[node name="@MeshInstance3D@28693" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 303)
+mesh = SubResource("SphereMesh_v327u")
+
+[node name="@MeshInstance3D@28694" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 303)
+mesh = SubResource("SphereMesh_wnrat")
+
+[node name="@MeshInstance3D@28695" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 353.5)
+mesh = SubResource("SphereMesh_i2635")
+
+[node name="@MeshInstance3D@28696" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 353.5)
+mesh = SubResource("SphereMesh_8i66w")
+
+[node name="@MeshInstance3D@28697" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 353.5)
+mesh = SubResource("SphereMesh_7ts3p")
+
+[node name="@MeshInstance3D@28698" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 353.5)
+mesh = SubResource("SphereMesh_62iik")
+
+[node name="@MeshInstance3D@28699" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_dslgb")
+
+[node name="@MeshInstance3D@28700" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_i8hbn")
+
+[node name="@MeshInstance3D@28701" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_dmiwf")
+
+[node name="@MeshInstance3D@28702" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_campn")
+
+[node name="@MeshInstance3D@28703" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_lwg4x")
+
+[node name="@MeshInstance3D@28704" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 353.5)
+mesh = SubResource("SphereMesh_l8uhd")
+
+[node name="@MeshInstance3D@28705" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 50.5, 404)
+mesh = SubResource("SphereMesh_ccwdw")
+
+[node name="@MeshInstance3D@28706" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 50.5, 404)
+mesh = SubResource("SphereMesh_atke6")
+
+[node name="@MeshInstance3D@28707" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 50.5, 404)
+mesh = SubResource("SphereMesh_qxruf")
+
+[node name="@MeshInstance3D@28708" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 50.5, 404)
+mesh = SubResource("SphereMesh_wm5oe")
+
+[node name="@MeshInstance3D@28709" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 50.5, 404)
+mesh = SubResource("SphereMesh_340ug")
+
+[node name="@MeshInstance3D@28710" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 50.5, 404)
+mesh = SubResource("SphereMesh_gt5v6")
+
+[node name="@MeshInstance3D@28711" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 50.5, 404)
+mesh = SubResource("SphereMesh_ajmqt")
+
+[node name="@MeshInstance3D@28712" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 50.5, 404)
+mesh = SubResource("SphereMesh_ibxv0")
+
+[node name="@MeshInstance3D@28713" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 50.5, 404)
+mesh = SubResource("SphereMesh_powsi")
+
+[node name="@MeshInstance3D@28714" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 50.5, 404)
+mesh = SubResource("SphereMesh_1jdpk")
+
+[node name="@MeshInstance3D@28715" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 0)
+mesh = SubResource("SphereMesh_ju4x2")
+
+[node name="@MeshInstance3D@28716" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 0)
+mesh = SubResource("SphereMesh_gribf")
+
+[node name="@MeshInstance3D@28717" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 0)
+mesh = SubResource("SphereMesh_jq7yn")
+
+[node name="@MeshInstance3D@28718" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 0)
+mesh = SubResource("SphereMesh_o0r3o")
+
+[node name="@MeshInstance3D@28719" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 0)
+mesh = SubResource("SphereMesh_6djoa")
+
+[node name="@MeshInstance3D@28720" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 0)
+mesh = SubResource("SphereMesh_xl3qc")
+
+[node name="@MeshInstance3D@28721" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 0)
+mesh = SubResource("SphereMesh_6khun")
+
+[node name="@MeshInstance3D@28722" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 0)
+mesh = SubResource("SphereMesh_hcgm4")
+
+[node name="@MeshInstance3D@28723" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 0)
+mesh = SubResource("SphereMesh_wqb4u")
+
+[node name="@MeshInstance3D@28724" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 0)
+mesh = SubResource("SphereMesh_to83c")
+
+[node name="@MeshInstance3D@28725" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 50.5)
+mesh = SubResource("SphereMesh_obr6i")
+
+[node name="@MeshInstance3D@28726" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 50.5)
+mesh = SubResource("SphereMesh_3elvo")
+
+[node name="@MeshInstance3D@28727" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 50.5)
+mesh = SubResource("SphereMesh_3tcad")
+
+[node name="@MeshInstance3D@28728" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 50.5)
+mesh = SubResource("SphereMesh_8wbj1")
+
+[node name="@MeshInstance3D@28729" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 50.5)
+mesh = SubResource("SphereMesh_nrqm6")
+
+[node name="@MeshInstance3D@28730" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 50.5)
+mesh = SubResource("SphereMesh_kuob7")
+
+[node name="@MeshInstance3D@28731" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 50.5)
+mesh = SubResource("SphereMesh_shc2u")
+
+[node name="@MeshInstance3D@28732" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 50.5)
+mesh = SubResource("SphereMesh_6scco")
+
+[node name="@MeshInstance3D@28733" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 50.5)
+mesh = SubResource("SphereMesh_84vbt")
+
+[node name="@MeshInstance3D@28734" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 50.5)
+mesh = SubResource("SphereMesh_plo5r")
+
+[node name="@MeshInstance3D@28735" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 101)
+mesh = SubResource("SphereMesh_yyrn5")
+
+[node name="@MeshInstance3D@28736" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 101)
+mesh = SubResource("SphereMesh_lt3r0")
+
+[node name="@MeshInstance3D@28737" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 101)
+mesh = SubResource("SphereMesh_msyuw")
+
+[node name="@MeshInstance3D@28738" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 101)
+mesh = SubResource("SphereMesh_51b7m")
+
+[node name="@MeshInstance3D@28739" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 101)
+mesh = SubResource("SphereMesh_svssj")
+
+[node name="@MeshInstance3D@28740" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 101)
+mesh = SubResource("SphereMesh_rtvt2")
+
+[node name="@MeshInstance3D@28741" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 101)
+mesh = SubResource("SphereMesh_wbm6a")
+
+[node name="@MeshInstance3D@28742" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 101)
+mesh = SubResource("SphereMesh_f1l3q")
+
+[node name="@MeshInstance3D@28743" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 101)
+mesh = SubResource("SphereMesh_8w2h3")
+
+[node name="@MeshInstance3D@28744" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 101)
+mesh = SubResource("SphereMesh_icyqc")
+
+[node name="@MeshInstance3D@28745" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 151.5)
+mesh = SubResource("SphereMesh_si3tr")
+
+[node name="@MeshInstance3D@28746" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 151.5)
+mesh = SubResource("SphereMesh_2f5oo")
+
+[node name="@MeshInstance3D@28747" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 151.5)
+mesh = SubResource("SphereMesh_t7fq0")
+
+[node name="@MeshInstance3D@28748" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 151.5)
+mesh = SubResource("SphereMesh_s1rvs")
+
+[node name="@MeshInstance3D@28749" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 151.5)
+mesh = SubResource("SphereMesh_5gv7g")
+
+[node name="@MeshInstance3D@28750" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 151.5)
+mesh = SubResource("SphereMesh_ew6lg")
+
+[node name="@MeshInstance3D@28751" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 151.5)
+mesh = SubResource("SphereMesh_jmrmn")
+
+[node name="@MeshInstance3D@28752" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 151.5)
+mesh = SubResource("SphereMesh_j24ke")
+
+[node name="@MeshInstance3D@28753" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 151.5)
+mesh = SubResource("SphereMesh_7bbcc")
+
+[node name="@MeshInstance3D@28754" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 151.5)
+mesh = SubResource("SphereMesh_kue22")
+
+[node name="@MeshInstance3D@28755" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 202)
+mesh = SubResource("SphereMesh_d1h8o")
+
+[node name="@MeshInstance3D@28756" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 202)
+mesh = SubResource("SphereMesh_n0hv6")
+
+[node name="@MeshInstance3D@28757" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 202)
+mesh = SubResource("SphereMesh_rae51")
+
+[node name="@MeshInstance3D@28758" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 202)
+mesh = SubResource("SphereMesh_tsuh4")
+
+[node name="@MeshInstance3D@28759" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 202)
+mesh = SubResource("SphereMesh_er1gk")
+
+[node name="@MeshInstance3D@28760" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 202)
+mesh = SubResource("SphereMesh_itkp5")
+
+[node name="@MeshInstance3D@28761" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 202)
+mesh = SubResource("SphereMesh_fhtak")
+
+[node name="@MeshInstance3D@28762" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 202)
+mesh = SubResource("SphereMesh_7ki37")
+
+[node name="@MeshInstance3D@28763" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 202)
+mesh = SubResource("SphereMesh_y37u2")
+
+[node name="@MeshInstance3D@28764" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 202)
+mesh = SubResource("SphereMesh_0x5jn")
+
+[node name="@MeshInstance3D@28765" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 252.5)
+mesh = SubResource("SphereMesh_uogpu")
+
+[node name="@MeshInstance3D@28766" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 252.5)
+mesh = SubResource("SphereMesh_6whgt")
+
+[node name="@MeshInstance3D@28767" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 252.5)
+mesh = SubResource("SphereMesh_31mce")
+
+[node name="@MeshInstance3D@28768" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 252.5)
+mesh = SubResource("SphereMesh_8h4og")
+
+[node name="@MeshInstance3D@28769" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 252.5)
+mesh = SubResource("SphereMesh_26uuq")
+
+[node name="@MeshInstance3D@28770" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 252.5)
+mesh = SubResource("SphereMesh_we8w8")
+
+[node name="@MeshInstance3D@28771" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 252.5)
+mesh = SubResource("SphereMesh_bdmjr")
+
+[node name="@MeshInstance3D@28772" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 252.5)
+mesh = SubResource("SphereMesh_rxeu8")
+
+[node name="@MeshInstance3D@28773" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 252.5)
+mesh = SubResource("SphereMesh_smnbd")
+
+[node name="@MeshInstance3D@28774" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 252.5)
+mesh = SubResource("SphereMesh_dh4xp")
+
+[node name="@MeshInstance3D@28775" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 303)
+mesh = SubResource("SphereMesh_ritrn")
+
+[node name="@MeshInstance3D@28776" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 303)
+mesh = SubResource("SphereMesh_h723w")
+
+[node name="@MeshInstance3D@28777" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 303)
+mesh = SubResource("SphereMesh_w7iae")
+
+[node name="@MeshInstance3D@28778" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 303)
+mesh = SubResource("SphereMesh_v1uk6")
+
+[node name="@MeshInstance3D@28779" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 303)
+mesh = SubResource("SphereMesh_76reo")
+
+[node name="@MeshInstance3D@28780" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 303)
+mesh = SubResource("SphereMesh_poorb")
+
+[node name="@MeshInstance3D@28781" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 303)
+mesh = SubResource("SphereMesh_cylvt")
+
+[node name="@MeshInstance3D@28782" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 303)
+mesh = SubResource("SphereMesh_47itc")
+
+[node name="@MeshInstance3D@28783" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 303)
+mesh = SubResource("SphereMesh_jteqv")
+
+[node name="@MeshInstance3D@28784" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 303)
+mesh = SubResource("SphereMesh_2v8ny")
+
+[node name="@MeshInstance3D@28785" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 353.5)
+mesh = SubResource("SphereMesh_wx1ej")
+
+[node name="@MeshInstance3D@28786" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 353.5)
+mesh = SubResource("SphereMesh_g5wi6")
+
+[node name="@MeshInstance3D@28787" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 353.5)
+mesh = SubResource("SphereMesh_mtpcc")
+
+[node name="@MeshInstance3D@28788" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 353.5)
+mesh = SubResource("SphereMesh_polb4")
+
+[node name="@MeshInstance3D@28789" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 353.5)
+mesh = SubResource("SphereMesh_3dbe0")
+
+[node name="@MeshInstance3D@28790" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 353.5)
+mesh = SubResource("SphereMesh_d5ugt")
+
+[node name="@MeshInstance3D@28791" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 353.5)
+mesh = SubResource("SphereMesh_qmwfs")
+
+[node name="@MeshInstance3D@28792" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 353.5)
+mesh = SubResource("SphereMesh_fmy07")
+
+[node name="@MeshInstance3D@28793" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 353.5)
+mesh = SubResource("SphereMesh_xhea4")
+
+[node name="@MeshInstance3D@28794" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 353.5)
+mesh = SubResource("SphereMesh_5obq3")
+
+[node name="@MeshInstance3D@28795" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 101, 404)
+mesh = SubResource("SphereMesh_0ev3v")
+
+[node name="@MeshInstance3D@28796" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.5, 101, 404)
+mesh = SubResource("SphereMesh_jaoxi")
+
+[node name="@MeshInstance3D@28797" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101, 101, 404)
+mesh = SubResource("SphereMesh_xmatj")
+
+[node name="@MeshInstance3D@28798" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.5, 101, 404)
+mesh = SubResource("SphereMesh_ds63e")
+
+[node name="@MeshInstance3D@28799" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.00003, 101, 404)
+mesh = SubResource("SphereMesh_adesw")
+
+[node name="@MeshInstance3D@28800" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.50003, 101, 404)
+mesh = SubResource("SphereMesh_8528k")
+
+[node name="@MeshInstance3D@28801" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.00003, 101, 404)
+mesh = SubResource("SphereMesh_yc2y8")
+
+[node name="@MeshInstance3D@28802" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.50003, 101, 404)
+mesh = SubResource("SphereMesh_7b40o")
+
+[node name="@MeshInstance3D@28803" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.00003, 101, 404)
+mesh = SubResource("SphereMesh_1ekr8")
+
+[node name="@MeshInstance3D@28804" type="MeshInstance3D" parent="grid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 454.50003, 101, 404)
+mesh = SubResource("SphereMesh_o3yyr")
