@@ -12,12 +12,11 @@ using namespace godot;
 
 class GNode : public Node3D {
     GDCLASS(GNode, Node3D);
-    double id;
+public:
+    int id;
 	
 	float g;
 	float rhs;
-
-	string name;
 
 	bool nodeChanged;
 	bool nodeAvailable;
@@ -25,23 +24,28 @@ class GNode : public Node3D {
     //TODO: This pointer may couse trouble
     std::set <GNode*> connection;//A list of all connections (doubly)
 
-	//set<Cost> costs;//A sorted list of edge costs per node
+	//set<GCost> costs;//A sorted list of edge costs per node
 
 	Location location;//Location(float cordX, float cordY, float cordZ)
-
 protected:
     static void _bind_methods() {
         ClassDB::bind_method(D_METHOD("getG"), &GNode::getG);
+        ClassDB::bind_method(D_METHOD("getID"), &GNode::getID);
+        ClassDB::bind_method(D_METHOD("getRHS"), &GNode::getRHS);
+        ClassDB::bind_method(D_METHOD("getAvailable"), &GNode::getAvailable);
+        ClassDB::bind_method(D_METHOD("getChanged"), &GNode::getChanged);
 
-        PropertyInfo info(
-            Variant::FLOAT,
-            "g",
-            PROPERTY_HINT_NONE,
-            "",
-            PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY
-        );
+        PropertyInfo info_id(Variant::INT, "id", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
+        ClassDB::add_property("GNode", info_id, "", "getID");
+        PropertyInfo info_rhs(Variant::FLOAT, "rhs", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
+        ClassDB::add_property("GNode", info_rhs, "", "getRHS");
+        PropertyInfo info_g(Variant::FLOAT, "g", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
+        ClassDB::add_property("GNode", info_g, "", "getG");
+        PropertyInfo info_available(Variant::FLOAT, "nodeAvailable", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
+        ClassDB::add_property("GNode", info_available, "", "getAvailable");
+        PropertyInfo info_changed(Variant::FLOAT, "nodeChanged", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
+        ClassDB::add_property("GNode", info_changed, "", "getChanged");
 
-        ClassDB::add_property("GNode", info, "", "getG");
         ClassDB::bind_method(D_METHOD("_ready"), &GNode::_ready);
     }
 
@@ -107,9 +111,11 @@ public:
 		this->nodeChanged != this->nodeChanged;
 	}
 
-    float getG() const {
-        return g;
-    }
+    float getG() const {return g;}
+    int getID() const {return id;}
+    float getRHS() const {return rhs;}
+    bool getAvailable() const {return nodeAvailable;}
+    bool getChanged() const {return nodeChanged;}
 
     void _ready() {
         UtilityFunctions::print("GNode is alive");
