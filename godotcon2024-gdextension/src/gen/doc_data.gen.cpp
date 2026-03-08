@@ -2,7 +2,7 @@
 
 #include <godot_cpp/godot.hpp>
 
-static const char *_doc_data_hash = "-7461900178259284368";
+static const char *_doc_data_hash = "-5210710390751462865";
 static const int _doc_data_uncompressed_size = 628;
 static const int _doc_data_compressed_size = 356;
 static const unsigned char _doc_data_compressed[] = {

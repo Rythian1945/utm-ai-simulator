@@ -46,7 +46,6 @@ protected:
         PropertyInfo info_changed(Variant::FLOAT, "nodeChanged", PROPERTY_HINT_NONE, "", PROPERTY_USAGE_EDITOR | PROPERTY_USAGE_READ_ONLY);
         ClassDB::add_property("GNode", info_changed, "", "getChanged");
 
-        ClassDB::bind_method(D_METHOD("_ready"), &GNode::_ready);
     }
 
 public:

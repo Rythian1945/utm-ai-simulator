@@ -1,6 +1,7 @@
 #pragma once
 #include "glinkedlistnodes.h"
 #include <math.h>
+#include <algorithm>
 
 //The graph is generated special to the simulation interface that D* is running on
 //All this class does is assign connections between nodes based on proximity and id number
