@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://dloqpksm8rbnl" path="res://grid_logic.gd" id="3_puw62"]
 [ext_resource type="Script" uid="uid://c14ioy0b1s0jw" path="res://grid_visual.gd" id="4_30i2v"]
 [ext_resource type="PackedScene" uid="uid://dtq1miflhxpmd" path="res://grid3D/grid.tscn" id="5_ardpj"]
+[ext_resource type="Script" uid="uid://b6ntq8q9qjvsi" path="res://run_recorder.gd" id="6_rrec"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d5du7"]
 albedo_texture = ExtResource("2_puw62")
@@ -1110,6 +1111,11 @@ script = ExtResource("3_puw62")
 
 [node name="GridVisual" type="Node3D" parent="."]
 script = ExtResource("4_30i2v")
+
+[node name="RunRecorder" type="Node" parent="."]
+script = ExtResource("6_rrec")
+camera_path = NodePath("../Camera3D")
+capture_interval = 2.0
 
 [node name="grid" parent="." instance=ExtResource("5_ardpj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 318.118, 3.872385, -1419.157)
